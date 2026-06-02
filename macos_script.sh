@@ -147,7 +147,12 @@ echo "alias clean_branches='git fetch --prune && git branch -vv | grep \": gone]
 
 # 8. Install AI Tools
 
-confirm_and_run "Install Gemini CLI?" brew install gemini-cli
+echo "Install Antigravity CLI? [y/n]"
+read confirmation
+if [[ "$confirmation" == "y" ]]; then
+    curl -fsSL https://antigravity.google/cli/install.sh | bash
+fi
+
 confirm_and_run "Install Copilot CLI?" brew install copilot-cli
 
 echo "Install Claude Code CLI? [y/n]"
