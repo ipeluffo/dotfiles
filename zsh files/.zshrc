@@ -80,6 +80,9 @@ plugins=(
     you-should-use
 )
 
+# Additional completion paths (must be set before oh-my-zsh runs compinit)
+fpath=(${ASDF_DATA_DIR:-$HOME/.asdf}/completions ~/.zfunc $fpath)
+
 source $ZSH/oh-my-zsh.sh
 
 # User configuration
@@ -117,26 +120,14 @@ source $ZSH/oh-my-zsh.sh
 # unsetopt share_history
 
 # asdf
-. $(brew --prefix asdf)/libexec/asdf.sh
 export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"
-# append completions to fpath
-fpath=(${ASDF_DATA_DIR:-$HOME/.asdf}/completions $fpath)
-# initialise completions with ZSH's compinit
-autoload -Uz compinit && compinit
-
-# autoenv
-# source /opt/homebrew/opt/autoenv/activate.sh
 
 # Created by `pipx` on 2025-03-13 12:57:50
 export PATH="$PATH:/Users/ignacio/.local/bin"
 
-# poetry
-fpath+=~/.zfunc
-autoload -Uz compinit && compinit
-
 # Google Cloud SDK
-source "/opt/homebrew/Caskroom/google-cloud-sdk/latest/google-cloud-sdk/completion.zsh.inc"
-# source "$(brew --prefix)/share/google-cloud-sdk/path.zsh.inc"
+source "$HOMEBREW_PREFIX/share/google-cloud-sdk/path.zsh.inc"
+source "$HOMEBREW_PREFIX/share/google-cloud-sdk/completion.zsh.inc"
 
 # Handy commands
 alias clean_branches='git fetch --prune && git branch -vv | grep ": gone]" | awk "{print \$1}" | xargs -I % git branch -D %'

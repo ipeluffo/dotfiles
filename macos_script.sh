@@ -29,18 +29,8 @@ fi
 confirm_and_run "Install VSCode?" brew install --cask visual-studio-code
 confirm_and_run "Install Postman?" brew install --cask postman
 confirm_and_run "Install Postgres CLI?" brew install pgcli
-confirm_and_run "Install Docker Desktop?" brew install --cask docker
+confirm_and_run "Install Docker Desktop?" brew install --cask docker-desktop
 confirm_and_run "Install iTerm2?" brew install --cask iterm2
-
-echo "Install autoenv? [y/n]"
-read -r confirmation
-if [[ "${confirmation:l}" == "y" ]]; then
-    # autoenv: https://github.com/hyperupcall/autoenv
-    brew install autoenv
-    echo "\n" >> ~/.zshrc
-    echo "# autoenv" >> ~/.zshrc
-    echo "source $(brew --prefix autoenv)/activate.sh" >> ~/.zshrc
-fi
 
 echo "Install direnv? [y/n]"
 read -r confirmation
@@ -158,7 +148,7 @@ if [[ "${confirmation:l}" == "y" ]]; then
     curl -fsSL https://antigravity.google/cli/install.sh | bash
 fi
 
-confirm_and_run "Install Copilot CLI?" brew install copilot-cli
+confirm_and_run "Install Copilot CLI?" brew install --cask copilot-cli
 
 echo "Install Claude Code CLI? [y/n]"
 read -r confirmation
@@ -174,4 +164,4 @@ fi
 
 confirm_and_run "Install Opencode desktop app?" brew install --cask opencode-desktop
 
-confirm_and_run "Install OpenAI Codex CLI?" brew install codex
+confirm_and_run "Install OpenAI Codex CLI?" brew install --cask codex

@@ -43,10 +43,6 @@ brew install --cask keka
 # https://formulae.brew.sh/cask/spotify#default / https://www.spotify.com/
 brew install --cask spotify
 
-# Tomighty: Pomodoro desktop timer
-# https://formulae.brew.sh/cask/tomighty#default / https://github.com/tomighty/tomighty-osx
-brew install --cask tomighty
-
 # Notion
 # https://formulae.brew.sh/cask/notion#default / https://www.notion.so/
 brew install --cask notion
