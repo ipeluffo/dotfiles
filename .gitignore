@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+._*
+
+# Local AI / Claude Code settings
+.claude/settings.local.json
+
+# Local overrides, secrets, and shell artifacts
+*.local
+.env
+.env.*
+.zsh_history
+.zcompdump*
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
