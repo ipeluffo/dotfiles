@@ -1,0 +1,20 @@
+# Extra Dev IDEs
+cask "intellij-idea"
+# cask "pycharm"
+
+# Browsers (uncomment as needed)
+# cask "google-chrome"
+# cask "brave-browser"
+# cask "firefox"
+# cask "microsoft-edge"
+
+# Productivity & Utilities
+cask "alt-tab"
+cask "google-drive"
+cask "grandperspective"
+cask "keepassxc"
+cask "keka"
+cask "notion"
+cask "numi"
+cask "rectangle"
+cask "spotify"
